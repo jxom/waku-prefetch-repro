@@ -1,12 +1,10 @@
 import type { ReactNode } from 'react'
 import { Link } from 'waku'
 
-import '../style.css'
-
 export default async function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="shell">
-      <nav className="nav">
+    <div>
+      <nav>
         <Link to="/" unstable_prefetchOnView>
           Home
         </Link>

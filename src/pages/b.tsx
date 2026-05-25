@@ -1,8 +1,8 @@
-import { RouteBWidget } from '../components/route-b-only.client'
+import { RouteBWidget } from '../components/route-b-only'
 
 export default async function RouteBPage() {
   return (
-    <main className="panel">
+    <main>
       <h1>Route B</h1>
       <RouteBWidget />
     </main>

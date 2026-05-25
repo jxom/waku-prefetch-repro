@@ -1,8 +1,8 @@
-import { RouteCWidget } from '../components/route-c-only.client'
+import { RouteCWidget } from '../components/route-c-only'
 
 export default async function RouteCPage() {
   return (
-    <main className="panel">
+    <main>
       <h1>Route C</h1>
       <RouteCWidget />
     </main>

@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "waku dev --host 127.0.0.1",
     "build": "waku build",
-    "check": "node scripts/check-prefetch-table.mjs",
-    "repro": "pnpm build && pnpm check"
+    "start": "waku start --host 127.0.0.1"
   },
   "dependencies": {
     "react": "19.2.4",

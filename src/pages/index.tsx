@@ -1,10 +1,10 @@
 export default async function HomePage() {
   return (
-    <main className="panel">
+    <main>
       <h1>Waku router prefetch repro</h1>
       <p>
-        The route links are configured with prefetch-on-view. The reproduction is
-        verified by parsing Waku's generated prefetch table after build.
+        The route links use prefetch-on-view. Open the browser network panel,
+        load this page, then click between routes.
       </p>
     </main>
   )
